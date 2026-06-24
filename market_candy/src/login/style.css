@@ -1,0 +1,25 @@
+:root{
+    --creme: #FFF8E7;
+    --amarelo: #FFD166;
+    --laranja: #F77F00;
+    --coral: #FF6B6B;
+    --vermelho: #E63946;
+    --text: #3D2C2E;
+}
+body{
+    background: linear-gradient(135deg, #FFD166, #FF6B6B);
+    min-height: 100vh;
+}
+
+.container{
+    background-color: white;
+    border: none;
+    border-radius: 15px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+}
+
+.error-div{
+    background-color: #FFE5E5;
+    color: #E63946;
+    border-radius: 8px;
+}

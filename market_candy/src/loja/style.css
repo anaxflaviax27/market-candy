@@ -1,0 +1,31 @@
+:root{
+    --cor-principal: #FF6B6B;   /* coral */
+    --cor-secundaria: #FFD166;  /* amarelo */
+    --cor-destaque: #F77F00;    /* laranja */
+    --cor-fundo: #FFF8E7;       /* creme */
+    --cor-texto: #3D2C2E;       /* marrom escuro */
+}
+body{
+    padding: 10px;
+    background-color: var(--cor-fundo);
+    color: var(--cor-texto);
+}
+.produto{
+    background-color: white;
+    border: 2px solid var(--cor-secundaria);
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+button{
+    background-color: var(--cor-principal);
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+button:hover{
+    background-color: var(--cor-destaque);
+    cursor: pointer;
+}

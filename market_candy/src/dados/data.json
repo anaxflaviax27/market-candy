@@ -1,0 +1,24 @@
+[
+    {
+        "id":1,
+        "desc": "Paçoca Santa Helena Paçoquita Original 1kg",
+        "imagem": "../../public/img.paçoquita.webp",
+        "valor": "R$27,90"
+    },
+    {
+    
+        "id":2,
+        "desc": "Bala Dadinho Tradicional Diziolli 600g",
+        "imagem": "../../public/dadinho.png",
+        "valor": "R$28,90"
+    },
+    {
+        
+        "id":3,
+        "desc": "Fini Tubes Azedinho Tutti Frutti 12unx15g",
+        "imagem": "../../public/imagem.png",
+        "valor": "R$19,99"
+
+    }
+    
+]
